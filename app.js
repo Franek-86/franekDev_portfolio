@@ -67,16 +67,18 @@ const p_bluesTarot = document.querySelector(".p_bluesTarot");
 const p_roadToSaintNicholas = document.querySelector(".p_roadToSaintNicholas");
 const p_tecnocupolePancaldi = document.querySelector(".p_tecnocupolePancaldi");
 const p_studiDentisticiMaffei = document.querySelector(
-  ".p_studiDentisticiMaffei"
+  ".p_studiDentisticiMaffei",
 );
 const p_ernestVerner = document.querySelector(".p_ernestVerner");
 const p_jumboClubs = document.querySelector(".p_jumboClubs");
+const p_accaDueO = document.querySelector(".p_accaDueO");
+const p_tiPiantoPerAmore = document.querySelector(".p_tiPiantoPerAmore");
 const p_theCoffeeBlend = document.querySelector(".p_theCoffeeBlend");
 const p_comfySlot = document.querySelector(".p_comfySlot");
 const p_cocktailsSet = document.querySelector(".p_cocktailsSet");
 const p_jumboColombiaTea = document.querySelector(".p_jumboColombiaTea");
 const p_technicalDocumentTemplate = document.querySelector(
-  ".p_technicalDocumentTemplate"
+  ".p_technicalDocumentTemplate",
 );
 const p_jobTracker = document.querySelector(".p_jobTracker");
 const p_githubUsers = document.querySelector(".p_githubUsers");
@@ -224,6 +226,9 @@ const translate = (attr) => {
   }
   if (p_jumboClubs) {
     p_jumboClubs.innerHTML = data[attr].p_jumboClubs;
+  }
+  if (p_accadueo) {
+    p_accadueo.innerHTML = data[attr].p_accadueo;
   }
   if (p_theCoffeeBlend) {
     p_theCoffeeBlend.innerHTML = data[attr].p_theCoffeeBlend;
