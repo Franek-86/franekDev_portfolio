@@ -8,15 +8,13 @@ export const data = {
     sidebarAbout: "About",
     sidebarContact: "Contact",
     sidebarProjects: "Projects",
-    bannerTitle: "I'm Franek",
-    bannerDescription: "Freelance Web Developer",
+    bannerTitle: "Web Developer",
+    bannerDescription: "Web app & AI integrations",
     bannerBtn: "HIRE ME",
     aboutTitle: "About",
     servicesTitle: "Services",
     aboutDescription1:
-      "Ciao a tutti! Mi chiamo Francesco Leccese ma potete chiamarmi Franek. Sono uno sviluppatore front-end con studi in Marketing e Comunicazione d'impresa, sei anni di esperienza nella fornitura di servizi IT per le imprese e due anni di esperienza nello sviluppo web.",
-    aboutDescription1:
-      " Hi all! I am Francesco Leccese but you can call me Franek. I am a front-end developer with Marketing and Communication studies, six years of experience providing IT services for businesses and two years of experience in web development.",
+      "I am a Web Developer based in Italy with Marketing and Communication studies and six years of experience providing IT services for customers geographically dispersed all over the world and one year of experience in web development.",
     aboutDescription2:
       " In have a passion for technology and visual arts, especially photography and design.",
     aboutMeBtn: "ABOUT ME",
@@ -85,20 +83,21 @@ export const data = {
 
   italian: {
     navHome: "Home",
-    navAbout: "Su di me",
+    navAbout: "Chi sono",
     navContact: "Contatti",
     navProjects: "Progetti",
     sidebarHome: "Home",
-    sidebarAbout: "Su di me",
+    sidebarAbout: "Chi sono",
     sidebarContact: "Contatti",
     sidebarProjects: "Progetti",
-    bannerTitle: "I'm Franek",
-    bannerDescription: "Freelance Web Developer",
+    bannerTitle: "Sviluppatore web",
+    bannerDescription: "Web app & integrazioni IA",
     bannerBtn: "LAVORIAMO INSIEME",
     aboutTitle: "su di me",
     servicesTitle: "Servizi",
     aboutDescription1:
-      "Ciao a tutti! Mi chiamo Francesco Leccese ma potete chiamarmi Franek. Sono uno sviluppatore front-end con studi in marketing e comunicazione d'impresa, sei anni di esperienza nella fornitura di servizi IT per le imprese e due anni di esperienza nello sviluppo web.",
+      "Sono uno sviluppatore web con studi in Marketing e Cmunicazione d'Impresa e sei anni di esperienza nella fornitura di servizi IT per le imprese e piu di tre anni di esperienza nello sviluppo web.",
+
     aboutDescription2:
       "Ho una passione per la tecnologia e le arti visive, in particolare la fotografia e il design.",
     aboutMeBtn: "SU DI ME",

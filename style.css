@@ -183,19 +183,25 @@ img {
 .touchTitle::first-letter {
   text-transform: uppercase;
 }
+
 .navAbout {
+  font-size: 10rem;
+  display: inline-block !important;
+  text-transform: lowercase;
+}
+.nav-link .navAbout::first-letter {
+  text-transform: uppercase;
+}
+/* .navAbout {
   display: inline-block !important;
   text-transform: lowercase !important;
-}
-.navAbout::first-letter {
-  text-transform: capitalize !important;
-}
+} */
 .sidebarAbout {
   display: inline-block !important;
-  text-transform: lowercase !important;
+  text-transform: lowercase;
 }
-
-.sidebarAbout::first-letter {
+.nav-link .sidebarAbout::first-letter {
+  display: inline-block !important;
   text-transform: uppercase !important;
 }
 
@@ -323,7 +329,7 @@ img {
   width: 100vw;
   height: 100vh;
   background-color: var(--clr-gray-2);
-  z-index: 2;
+  z-index: 1000;
   transform: translateX(-10000px);
   transition: var(--transition);
 }
