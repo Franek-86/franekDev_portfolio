@@ -227,8 +227,11 @@ const translate = (attr) => {
   if (p_jumboClubs) {
     p_jumboClubs.innerHTML = data[attr].p_jumboClubs;
   }
-  if (p_accadueo) {
-    p_accadueo.innerHTML = data[attr].p_accadueo;
+  if (p_accaDueO) {
+    p_accaDueO.innerHTML = data[attr].p_accaDueO;
+  }
+  if (p_tiPiantoPerAmore) {
+    p_tiPiantoPerAmore.innerHTML = data[attr].p_tiPiantoPerAmore;
   }
   if (p_theCoffeeBlend) {
     p_theCoffeeBlend.innerHTML = data[attr].p_theCoffeeBlend;
