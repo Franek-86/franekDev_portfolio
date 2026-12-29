@@ -61,8 +61,8 @@ export const data = {
     p_studiDentisticiMaffei:
       "Project built from start to end during my work experience in Developing.it. <i>Studi Dentistici Maffei</i> website has been built with <i>Wordpress</i> and by using <i>Elementor</i> page builder.",
     p_jumboClubs: `Explore the <i>Jumbo Clubs</i> events taking place in some of the top cities of the world! A project part of my <i>"Jumbo series"</i> which includes also "Coffee Blend" and "Jumbo colombian Tea". The <i>"Jumbo series"</i> has been conceived for academic purposes therefore is presenting products of fantasy.`,
-    p_accaDueO: `Website and management portal of <i>AccadueO Srl</i>, a service company.`,
-    p_tiPiantoPerAmore: `<i>Ti Pianto Per Amore </i> is the web app made for improving geen area within the metropolitan city of Bari`,
+    p_accaDueO: `<i>AccadueO Srl</i> is one of the leading providrs of civil and industrial cleaning services in the Puglia region. For AcceDueO I developed noth their website and a management portal named <i>H2P</i> – a unified web platform integrated with artificial intelligence. Ase parate section will be dedicated to the H2P portal, allowing it to be viewed and explored within a demostration environment.`,
+    p_tiPiantoPerAmore: `The <i>Ti Pianto Per Amore (I Plant For Love)</i> web app allows users to locate planting sites, reserve a tree – completed with personalized dedication plaque – and chat with other users. The initiative is routed in the philosophy of caring public green space. The web app is available for <i>Android</i> devices on <i>Play Store</i>, while for <i>iOS</i> devices, it can be installed using the <i>apk</i> file.`,
     p_theCoffeeBlend: `A project part of my <i>"Jumbo series"</i> which includes also "Jumbo Clubs" and "Jumbo colombian Tea". The <i>"Jumbo series"</i> has been conceived for academic purposes therefore is presenting products of fantasy. Choose your favorite coffee blend!`,
     p_comfySlot:
       "<i>Comfy Slot</i> is a web app built with the <i>React</i> framework which allows you (among several other options) to log in, choose among a database of products adding them to a cart and eventually simulating a purchase trough card payment. The <i>Comfy Slot</i> project as well as the <i>Job Tracker</i>, <i>Github Users</i> and <i>Cocktails Set</i> project are academic works created during my <i>web developer</i> courses.",
@@ -148,8 +148,8 @@ export const data = {
     p_studiDentisticiMaffei:
       "Progetto realizzato dall'inizio fino alla fase di pre produzione durante la mia esperienza lavorativa in Developing.it. Il sito web di <i>Studi Dentistici Maffei</i> è stato da me realizzato con <i>Wordpress</i> e utilizzando <i>Elementor</i>.",
     p_jumboClubs: `Esplora gli eventi <i>Jumbo Club</i> che si svolgono in alcune delle migliori città del mondo! Un progetto parte della mia <i>"serie Jumbo"</i> che comprende anche "Miscela di caffè" e "Tè colombiano Jumbo". La <i>"serie Jumbo"</i> è stata concepita per scopi accademici quindi presenta prodotti di fantasia.`,
-    p_accaDueO: `Sito Web e portale di controllo di <i>AccaDueO srl</i>, società di servizi.`,
-    p_tiPiantoPerAmore: `<i>Ti Pianto Per Amore</i> è la web app realizzata per incrementare le aree di verde nella città di Bari.`,
+    p_accaDueO: `<i>AccaDueO S.r.l</i> è azienda tra i principali punti di riferimento in Puglia per i servizi di pulizia civile e industriale. Per <i>AccaDueO</i> ho relizzato sia il sito web che il portale <i>H2P</i>, un'unica piattaforma web integrata con l'intelligenza artificiale. Al portale <i>H2P</i> verrà dedicata una scheda a parte che ne permetterà la visione e l'utilizzo in un ambiente dimostrativo.`,
+    p_tiPiantoPerAmore: `La web app <i>Ti Pianto Per Amore</i> permette di localizzare zone di piantagione e prenotare l'acquisto di un albero con apposita targa da dedicare e chattare con altri utenti. La filosofia di questa iniziativa è prendersi cura del verde pubblico. La web app è disponibile per i dispositivi <i>android</i> su <i>play store</i>. Per i dispositivi iOS è invece installabile via <i>apk</i>.`,
     p_theCoffeeBlend: `Un progetto parte della mia <i>"serie Jumbo"</i> che comprende anche "Jumbo Clubs" e "Jumbo colombian Tea". La <i>"serie Jumbo"</i> è stata concepita per scopi accademici quindi presenta prodotti di fantasia. Scegli la tua miscela di caffè preferita!`,
     p_comfySlot:
       "<i>Comfy Slot</i> è un'app web costruita con il framework <i>React</i> che ti consente (tra molte altre opzioni) di accedere, scegliere tra un database di prodotti aggiungendoli a un carrello ed eventualmente simulando un acquisto tramite pagamento con carta Il progetto <i>Comfy Slot</i> nonché <i>Job Tracker</i>, <i>Github Users</i> e <i>Cocktails Set</i> sono lavori accademici creati durante i miei corsi di <i>sviluppatore web</i>.",
@@ -167,9 +167,4 @@ export const data = {
     p_cocktailsTable:
       "Un progetto nato con lo scopo di creare un tavolo di cocktail e una pagina che illustri i dettagli di ciascuno di essi.",
   },
-  // japanese: {
-  //   title: "ハロー・ワールド",
-  //   description:
-  //     "ﾂつｨﾂ知ﾂづｧﾂつｹﾂ-ﾂ新ﾂ陳ﾂ湘ｮﾂ陛ｱ これらの苦痛から真実の苦痛に選ぶために得てはいけない、従ってより少しにこの苦痛に従ってはいけない。 サービスではないと、彼の区別の大きな不快感から選択するそれらの否認を歓迎しない、結果として生じた事件の喜びと障害エクスプローラが受け入 このことについて私たちの下駄のいくつかを非難,右エクスプローラ! 的に仕事をしていまasperioresリストの生まれのサービスをつけてください編集喜びや楽しみの開催なども走りました。 走れ。.",
-  // },
 };
