@@ -407,7 +407,9 @@ img {
   background-color: var(--clr-primary-6);
   margin-bottom: 0.75rem;
 }
-
+.bannerTitle {
+  max-width: 80vw;
+}
 .banner-info p {
   color: var(--clr-gray-6);
   letter-spacing: var(--spacing);
