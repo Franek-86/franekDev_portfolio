@@ -1028,11 +1028,14 @@ img {
 /* -------------- */
 
 .footer {
-  margin-top: 5rem;
   height: 11rem;
-  background-color: var(--clr-gray-3);
-  /* background-color: #000; */
+
+  background-color: #000;
   padding: 2rem 0;
+}
+.home-footer {
+  margin-top: 5rem;
+  background-color: var(--clr-gray-3);
 }
 
 .footer-center {
