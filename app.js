@@ -56,6 +56,11 @@ const singleContactTitle = document.querySelector(".singleContactTitle");
 const singleContactText1 = document.querySelector(".singleContactText1");
 const singleContactText2 = document.querySelector(".singleContactText2");
 const singleProjectsTitle = document.querySelector(".singleProjectsTitle");
+const timelineTitle = document.querySelector(".timelineTitle");
+const timelineTitle01 = document.querySelector(".timelineTitle01");
+const timelineTitle02 = document.querySelector(".timelineTitle02");
+const timelineTitle03 = document.querySelector(".timelineTitle03");
+const timelineTitle04 = document.querySelector(".timelineTitle04");
 const singleTimeline1 = document.querySelectorAll(".singleTimeline1");
 const singleTimeline2 = document.querySelector(".singleTimeline2");
 const singleTimeline3 = document.querySelector(".singleTimeline3");
@@ -200,6 +205,24 @@ const translate = (attr) => {
     singleTimeline4.textContent = data[attr].singleTimeline4;
     singleTimeline5.textContent = data[attr].singleTimeline5;
   }
+  if (timelineTitle) {
+    timelineTitle.textContent = data[attr].timelineTitle;
+  }
+  if (timelineTitle01) {
+    timelineTitle01.textContent = data[attr].timelineTitle01;
+  }
+  if (timelineTitle02) {
+    timelineTitle02.textContent = data[attr].timelineTitle02;
+  }
+  if (timelineTitle03) {
+    timelineTitle03.textContent = data[attr].timelineTitle03;
+  }
+  if (timelineTitle04) {
+    timelineTitle04.textContent = data[attr].timelineTitle04;
+  }
+  if (singleTimeline04) {
+    singleTimeline04.textContent = data[attr].singleTimeline04;
+  }
   if (singleTimeline01) {
     singleTimeline01.textContent = data[attr].singleTimeline01;
   }
@@ -211,6 +234,9 @@ const translate = (attr) => {
   }
   if (singleTimeline04) {
     singleTimeline04.textContent = data[attr].singleTimeline04;
+  }
+  if (timelineTitle) {
+    timelineTitle.textContent = data[attr].timelineTitle;
   }
   // projects page
 

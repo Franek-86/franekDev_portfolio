@@ -520,7 +520,8 @@ img {
 /* services*/
 /* -------------- */
 
-.services {
+.services,
+.timeline {
   background: var(--clr-gray-3);
 }
 
@@ -1000,6 +1001,7 @@ img {
   text-transform: uppercase;
   color: var(--clr-primary-6);
 }
+
 .card-footer-pic {
   height: 2rem;
   width: 2rem;
@@ -1026,8 +1028,10 @@ img {
 /* -------------- */
 
 .footer {
+  margin-top: 5rem;
   height: 11rem;
-  background-color: #000;
+  background-color: var(--clr-gray-3);
+  /* background-color: #000; */
   padding: 2rem 0;
 }
 

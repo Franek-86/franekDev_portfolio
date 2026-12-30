@@ -8,7 +8,7 @@ export const data = {
     sidebarAbout: "About",
     sidebarContact: "Contact",
     sidebarProjects: "Projects",
-    bannerTitle: "Web Developer",
+    bannerTitle: "Web App Developer",
     bannerDescription: "Web app & AI integrations",
     bannerBtn: "HIRE ME",
     aboutTitle: "About",
@@ -42,6 +42,11 @@ export const data = {
     singleContactText2: ". You can also reach me on Linkedin at",
     singleProjectsTitle: "my projects",
     singleProcessTitle: "The creative process",
+    timelineTitle: "The creative process",
+    timelineTitle01: "Analysis",
+    timelineTitle02: "Proposition",
+    timelineTitle03: "Design & Developement",
+    timelineTitle04: "Continuous improvement",
     singleTimeline01:
       "Every project begins with understanding the needs and objectives. Together, we explore the context, discuss ideas and identify the requirements the project needs to address.",
     singleTimeline02:
@@ -122,7 +127,11 @@ export const data = {
       "Se vuoi contattarmi contattarmi, puoi inviarmi un'e-mail a",
     singleContactText2: ". Puoi anche raggiungermi su Linkedin all'indirizzo",
     singleProjectsTitle: "i miei progetti",
-    singleProcessTitle: "Il Processo creativo",
+    timelineTitle: "Il Processo creativo",
+    timelineTitle01: "Analisi",
+    timelineTitle02: "Proposta",
+    timelineTitle03: "Design & Developement",
+    timelineTitle04: "Miglioramento continuo",
     singleTimeline01:
       "Ogni progetto inizia dalla comprensione delle esigenze e degli obiettivi. Analizziamo insieme il contesto, approfondiamo le ideee individuiamo le necessità a cui il progetto dovrà rispondere.",
     singleTimeline02:
