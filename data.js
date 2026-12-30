@@ -17,7 +17,7 @@ export const data = {
       "I am a Web Developer based in Italy with Marketing and Communication studies and six years of experience providing IT services for customers geographically dispersed all over the world and one year of experience in web development.",
     aboutDescription2:
       " In have a passion for technology and visual arts, especially photography and design.",
-    aboutMeBtn: "ABOUT ME",
+    aboutMeBtn: "Read more",
     webDevelopmentText:
       "Create, build, and maintain your websites and web applications.",
     webDesignText:
@@ -41,17 +41,15 @@ export const data = {
       "   If you are looking to get ahold of me, you can send me an email at",
     singleContactText2: ". You can also reach me on Linkedin at",
     singleProjectsTitle: "my projects",
-    singleTimeline1: "at",
-    singleTimeline3:
-      "Responsible for overseeing the day-to-day activities of service-desk operations to ensure users and business teams receive the support they require",
-    singleTimeline4:
-      "Analyze and resolve customer concerns and problems, diagnose the root cause, and document interactions. Provide on-call and ongoing second line troubleshooting, technical, and hardware advice and suggestions. Support remote and local upgrades, installations, and maintenance.",
-    singleTimeline5:
-      "Providing first line IT support to users located worldwide and handling company’s high severity impact incidents.",
+    singleProcessTitle: "The creative process",
     singleTimeline01:
-      "Build, create and maintain full responsive web app or websites. More information about the technologies used for building each of the websites are available in my",
+      "Every project begins with understanding the needs and objectives. Together, we explore the context, discuss ideas and identify the requirements the project needs to address.",
     singleTimeline02:
-      "Building frontend interface of companies management system and Wordpress websites using custom templates",
+      " Based on the information gathered, we define a shared project proposal, establishing the direction, the features to be developed and the solutions best suited to achive our objectives.",
+    singleTimeline03:
+      " We turn ideas into a tangible solution, taking care of interface design and feature development. We work in stages, mantaining an ongoing dialogue throughout the process and keeping quality at the center of every decision",
+    singleTimeline04:
+      "Together we evaluate the project's performance, analyze the results and identify opportunities of improvement.",
     p_bluesTarot:
       "A project built with the purpose of promoting the photographic exhibition <i>Blue Tarot</i> of the Italian photographer <i>Maria Martinelli</i>. It is a two pages website, first page is providing information of the exhibition, second page is a multimedia photo gallery.",
     p_roadToSaintNicholas:
@@ -100,7 +98,7 @@ export const data = {
 
     aboutDescription2:
       "Ho una passione per la tecnologia e le arti visive, in particolare la fotografia e il design.",
-    aboutMeBtn: "SU DI ME",
+    aboutMeBtn: "Più informazioni",
     webDevelopmentText:
       "Crea, costruisce e gestisce i tuoi siti web e le tue applicazioni web",
     webDesignText:
@@ -124,21 +122,16 @@ export const data = {
       "Se vuoi contattarmi contattarmi, puoi inviarmi un'e-mail a",
     singleContactText2: ". Puoi anche raggiungermi su Linkedin all'indirizzo",
     singleProjectsTitle: "i miei progetti",
-    singleTimeline1: "presso",
-    singleTimeline3:
-      "Responsabile della supervisione delle attività quotidiane delle operazioni del service desk per garantire che gi clienti e i team aziendali ricevano il supporto necessario",
-    singleTimeline4:
-      "Analizzare e risolvere le richieste, i problemi e le preoccupazioni dei clienti, diagnosticarne la causa principale e documentarne le interazioni",
-    singleTimeline5:
-      "Fornire supporto IT a clienti situati in diverse località del mondo",
+    singleProcessTitle: "Il Processo creativo",
     singleTimeline01:
-      "Creare, costruire e mantenere full responsive web app o websites. Più informazioni sulle tecnologie utilizzate per la costruzione dei siti su cui ho lavorato sono disponibili nella mia",
+      "Ogni progetto inizia dalla comprensione delle esigenze e degli obiettivi. Analizziamo insieme il contesto, approfondiamo le ideee individuiamo le necessità a cui il progetto dovrà rispondere.",
     singleTimeline02:
-      "Creare, costruire e mantenere full responsive web app o websites. Più informazioni sulle tecnologie utilizzate per la costruzione dei siti su cui ho lavorato sono disponibili nella mia",
-    singleTimeline02:
-      "Building frontend interface of companies management system and Wordpress websites using custom templates",
-    singleTimeline02:
-      "Costruire l'interfaccia grafica dei sistemi gestionali delle imprese e sviluppare siti su Wordpress utilizzando templates customatizzati",
+      " Sulla base delle informazioni raccolte, definiamo una proposta progettuale condivisa, individuando la direzione da seguire, le funzionalità da sviluppare e le soluzioni più adatte agli obiettivi prefissati.",
+    singleTimeline03:
+      " Trasformiamo le idee in un progetto concreto, occupiamoci dellla progettazione dell'interfaccia e dello sviluppo delle funzionalità. Procediamo per fasi, confrontandoci durante il percorso e mantenendo il focus sulla qualità del risultato.",
+
+    singleTimeline04:
+      " Verifichiamo insieme il funzionamento del progetto, analizziamo i risultati e individuiamo possibili aree di miglioramento. Ogni risultato diventa un punto di partenza per nuove ottimizzazioni e evoluzioni.",
     p_bluesTarot:
       "Un progetto nato con lo scopo di promuovere la mostra fotografica <i>Blue Tarot</i> della fotografa italiana <i>Maria Martinelli</i>. È un sito di due pagine, la prima pagina fornisce le informazioni sulla mostra , la seconda pagina è una galleria fotografica multimediale.",
     p_roadToSaintNicholas:

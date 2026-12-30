@@ -63,6 +63,8 @@ const singleTimeline4 = document.querySelector(".singleTimeline4");
 const singleTimeline5 = document.querySelector(".singleTimeline5");
 const singleTimeline01 = document.querySelector(".singleTimeline01");
 const singleTimeline02 = document.querySelector(".singleTimeline02");
+const singleTimeline03 = document.querySelector(".singleTimeline03");
+const singleTimeline04 = document.querySelector(".singleTimeline04");
 const p_bluesTarot = document.querySelector(".p_bluesTarot");
 const p_roadToSaintNicholas = document.querySelector(".p_roadToSaintNicholas");
 const p_tecnocupolePancaldi = document.querySelector(".p_tecnocupolePancaldi");
@@ -203,6 +205,12 @@ const translate = (attr) => {
   }
   if (singleTimeline02) {
     singleTimeline02.textContent = data[attr].singleTimeline02;
+  }
+  if (singleTimeline03) {
+    singleTimeline03.textContent = data[attr].singleTimeline03;
+  }
+  if (singleTimeline04) {
+    singleTimeline04.textContent = data[attr].singleTimeline04;
   }
   // projects page
 
